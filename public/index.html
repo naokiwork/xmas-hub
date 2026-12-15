@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3a0d18">
+  <title>クリスマスのおもちゃ箱 🎁 6つのクリスマスアプリ</title>
+  <meta name="description" content="ツリーの飾りつけ、動くカード、プレゼント交換くじ、雪だるま、一筆書きパズル、みんなで飾るツリー。クリスマスに遊べる6つのWebアプリをひとつにまとめました。">
+  <meta property="og:title" content="クリスマスのおもちゃ箱 🎁">
+  <meta property="og:description" content="ひとりでも、みんなでも。クリスマスに遊べる6つのWebアプリをまとめました。">
+  <meta property="og:image" content="/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <link rel="stylesheet" href="/style.css?v=1">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="hero">
+    <div class="garland" aria-hidden="true"></div>
+    <p class="kicker">6つのクリスマスWebアプリ</p>
+    <h1><span class="lid">🎁</span> クリスマスの<br class="sp">おもちゃ箱</h1>
+    <p class="count" id="countdown">クリスマスまで あと…</p>
+    <p class="lead">ひとりでのんびり、家族や友だちとわいわい。<br>どれもインストールなし、スマホですぐ遊べます。</p>
+  </header>
+
+  <main class="wrap">
+    <section class="pick" id="pick" aria-labelledby="pickTitle">
+      <h2 id="pickTitle">⭐ 今日のおすすめ</h2>
+      <a class="pick-card" id="pickCard" href="#">
+        <img id="pickImg" alt="" width="800" height="420">
+        <div class="pick-body">
+          <b id="pickName"></b>
+          <span id="pickText"></span>
+          <span class="go">あそぶ →</span>
+        </div>
+      </a>
+    </section>
+
+    <nav class="filters" aria-label="しぼりこみ">
+      <button type="button" class="filter" data-f="all" aria-pressed="true">すべて</button>
+      <button type="button" class="filter" data-f="solo" aria-pressed="false">🧑 ひとりで</button>
+      <button type="button" class="filter" data-f="group" aria-pressed="false">👨‍👩‍👧 みんなで</button>
+      <button type="button" class="filter" data-f="daily" aria-pressed="false">📅 毎日あそべる</button>
+    </nav>
+
+    <ul class="grid" id="grid"></ul>
+
+    <section class="how">
+      <h2>こんなふうに使えます</h2>
+      <ol>
+        <li><b>クリスマス会の前に</b>　🎁 プレゼント交換くじで相手を決めて、💌 カードで招待</li>
+        <li><b>当日みんなで</b>　🎄 合同ツリーをいっしょに飾って、🛷 サンタ便のタイムを競争</li>
+        <li><b>ひとりの夜に</b>　⛄ 雪だるまをころがして、🌟 自分だけのツリーを飾る</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with 🎄 — すべて Cloudflare Workers で動いています</p>
+  </footer>
+  <script src="/app.js?v=1"></script>
+</body>
+</html>
