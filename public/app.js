@@ -36,6 +36,26 @@
       desc: '今ページを開いている人みんなで、ひとつのツリーを飾ります。あなたの飾りはすぐに全員の画面へ。星をタップするとキラキラが届きます。',
       tags: ['group'],
     },
+    {
+      id: 'advent', e: '🗓️', name: 'アドベントカレンダー', url: `https://xmas-advent.${BASE}/`, img: '/img/advent.jpg',
+      desc: '12月1日から25日まで、毎日ひとつ扉があけられます。中にはクリスマスの豆知識と、今日のちいさなミッション。',
+      tags: ['solo', 'daily'],
+    },
+    {
+      id: 'drop', e: '🎯', name: 'プレゼント・ドロップ', url: `https://xmas-present-drop.${BASE}/`, img: '/img/present-drop.jpg',
+      desc: '空飛ぶそりから、タイミングよくタップしてプレゼントをえんとつへ。まん中に入ればパーフェクト、続けて入ればコンボ。',
+      tags: ['solo'],
+    },
+    {
+      id: 'bell', e: '🔔', name: 'ハンドベル合奏', url: `https://xmas-handbell.${BASE}/`, img: '/img/handbell.jpg',
+      desc: '9つのベルをタップして演奏。曲をえらぶと次のベルが光るので、ジングルベルやきよしこの夜がすぐにひけます。',
+      tags: ['solo', 'group'],
+    },
+    {
+      id: 'flake', e: '❄️', name: '雪の結晶メーカー', url: `https://xmas-snowflake.${BASE}/`, img: '/img/snowflake.jpg',
+      desc: '折った紙を指でなぞって切ると、ひらいた雪の結晶がすぐに見られます。できた結晶は画像で保存。',
+      tags: ['solo'],
+    },
   ];
   const TAG = { solo: ['🧑 ひとりで', ''], group: ['👨‍👩‍👧 みんなで', 'group'], daily: ['📅 毎日', 'daily'] };
 
