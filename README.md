@@ -31,3 +31,11 @@
 
 Cloudflare ダッシュボード → Workers & Pages → Create → Import a repository でこのリポジトリを選んでデプロイ。
 以後 `main` への push で自動デプロイされます。
+
+## 公開状態のチェック
+
+```bash
+bash tools/check.sh
+```
+
+11サイトの表示・シェア画像（OGP）・ホーム画面アイコン・おもちゃ箱へのリンクをまとめて確かめます。
